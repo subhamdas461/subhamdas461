@@ -6,7 +6,7 @@
 <ul>
   <li>🌱 I’m currently learning with ezzz..</li>
   <li>👯 I’m looking to collaborate with anyone.</li>
-  <li>📫 How to reach me: subhamdas461@gmail.com </li>
+  <li>📫 How to reach me: subham.das0699@gmail.com </li>
   <li>⚡ Fun fact: Charcoal pencil artist.</li>
 </ul> -->
 
@@ -52,7 +52,7 @@
     <img alt="followers" title="Follow me on Twitter" src="https://img.shields.io/badge/-Twitter-darkblue?style=flat-square&logo=twitter&logoColor=blue"/>
   </a>
   &nbsp
-  <a href="mailto:subhamdas461@gmail.com" target="blank">
+  <a href="mailto:subham.das0699@gmail.com" target="blank">
         <img alt="followers" title="Follow me on Medium" src="https://img.shields.io/badge/-Gmail-222222?style=flat-square&logo=Gmail"/>
   </a>
   &nbsp
