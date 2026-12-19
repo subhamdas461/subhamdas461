@@ -1,75 +1,109 @@
-<p align="center" >
- <h2 align="center">Hello There <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="29px">  I am Subham Das </h2>
-</p>
-
-<!--
-<ul>
-  <li>🌱 I’m currently learning with ezzz..</li>
-  <li>👯 I’m looking to collaborate with anyone.</li>
-  <li>📫 How to reach me: subham.das0699@gmail.com </li>
-  <li>⚡ Fun fact: Charcoal pencil artist.</li>
-</ul> -->
-
-<!-- ## Languages & Tools -->
-<!-- <span>
-
-  <img  height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png">
-
-  <img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png">
-
-  <img height="20" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/react/react.png">
-  <img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png">
-
-  <img height="20" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/css/css.png">
-
-  <img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png">
-
-  <img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png">
-  <img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png">
-  <img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png">
-
-  <img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png">
-  <img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png">
-
-  <img height="20" src="https://www.flaticon.com/svg/static/icons/svg/688/688064.svg">
-
-</span> -->
-<br>
+<!-- ===================== HEADER ===================== -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/subhamdas461" target="blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin">
-  </a>
-  &nbsp
-  <a href = "https://www.instagram.com/subba.JH" target="blank">
-        <img src="https://img.shields.io/badge/-Instagram -red?style=flat-square&logo=Instagram&logoColor=white">
-  </a>
-   &nbsp
-  <a href="https://subhamdas.netlify.app/" target="blank">
-    <img src="https://img.shields.io/badge/-Website-222222?style=flat-square&logo=Netlify">
-  </a>
-   &nbsp
-  <a href="https://www.twitter.com/_subhamdas" target="blank">
-    <img alt="followers" title="Follow me on Twitter" src="https://img.shields.io/badge/-Twitter-darkblue?style=flat-square&logo=twitter&logoColor=blue"/>
-  </a>
-  &nbsp
-  <a href="mailto:subham.das0699@gmail.com" target="blank">
-        <img alt="followers" title="Follow me on Medium" src="https://img.shields.io/badge/-Gmail-222222?style=flat-square&logo=Gmail"/>
-  </a>
-  &nbsp
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=220&section=header&text=Subham%20Das&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Charcoal%20Artist&descSize=18&descAlignY=58" width="100%" alt="header" />
 </p>
-<br>
-<br>
+
+<h2 align="center">
+  Hello There <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="29px" alt="wave"> I am Subham Das
+</h2>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=subhamdas461&show_icons=true&theme=tokyonight" alt="my github stats" width="420"/>&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhamdas461&layout=compact&theme=tokyonight" alt="languages" height="165">
-</p>
-<br>
-
-<p align="center"> 
-  <img align="center" width="450"  src="https://github-readme-streak-stats.herokuapp.com/?user=subhamdas461&theme=tokyonight" alt="streak" />
+  <a href="https://github.com/subhamdas461">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&multiline=false&width=520&height=45&lines=Welcome+to+my+GitHub+profile!;JavaScript+%7C+React+%7C+Node.js;I+love+building+things+for+the+web;Charcoal+pencil+artist+by+heart;Always+learning%2C+always+shipping" alt="Typing SVG" />
+  </a>
 </p>
 
-<br>
-<p align="center">Show some ❤️ by starring some of the repositories!
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=subhamdas461&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="profile views" />
+  <a href="https://github.com/subhamdas461?tab=followers">
+    <img src="https://img.shields.io/github/followers/subhamdas461?label=Followers&style=for-the-badge&color=bb9af7&labelColor=1a1b27&logo=github" alt="followers" />
+  </a>
+  <a href="https://github.com/subhamdas461?tab=repositories&sort=stargazers">
+    <img src="https://img.shields.io/github/stars/subhamdas461?label=Stars&style=for-the-badge&color=e0af68&labelColor=1a1b27&logo=starship&logoColor=e0af68" alt="stars" />
+  </a>
+</p>
+
+<!-- ===================== SOCIALS ===================== -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/subhamdas461" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/subba.JH" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://subhamdas.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Website-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Website" />
+  </a>
+  <a href="https://www.twitter.com/_subhamdas" target="_blank">
+    <img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+  </a>
+  <a href="mailto:subham.das0699@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+
+<!-- ===================== ABOUT ===================== -->
+## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="32" alt="computer"> About Me
+
+```js
+const subham = {
+  code:        ["JavaScript", "HTML", "CSS", "SQL"],
+  frameworks:  ["React", "Node.js"],
+  tools:       ["Git", "Docker", "MongoDB", "VS Code", "Terminal"],
+  currently:   "Learning something new every day 🌱",
+  lookingFor:  "Cool people to collaborate with 👯",
+  funFact:     "Charcoal pencil artist ✏️",
+};
+```
+
+<!-- ===================== TECH STACK ===================== -->
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" alt="tools"> Tech Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,html,css,react,nodejs,mongodb,mysql,docker,git,bash,vscode&perline=11&theme=dark" alt="tech stack" />
+  </a>
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+
+<!-- ===================== STATS ===================== -->
+## <img src="https://media.giphy.com/media/fLsd3MGDSSAqd5bdDZ/giphy.gif" width="30" alt="chart"> GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=subhamdas461&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="my github stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhamdas461&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=subhamdas461&theme=tokyonight&hide_border=true" alt="github streak" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=subhamdas461&theme=tokyonight" alt="profile details and contribution graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=subhamdas461&theme=tokyonight" alt="repos per language" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=subhamdas461&theme=tokyonight" alt="most commit language" width="49%" />
+</p>
+
+<!-- ===================== SNAKE ===================== -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/subhamdas461/subhamdas461/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/subhamdas461/subhamdas461/output/github-snake.svg" />
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/subhamdas461/subhamdas461/output/github-snake.svg" />
+  </picture>
+</p>
+
+<!-- ===================== FOOTER ===================== -->
+<p align="center">
+  <b>Show some ❤️ by starring some of the repositories!</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b27&height=120&section=footer" width="100%" alt="footer" />
 </p>
