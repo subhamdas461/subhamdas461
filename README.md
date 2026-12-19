@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=220&section=header&text=Subham%20Das&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Charcoal%20Artist&descSize=18&descAlignY=58" width="100%" alt="header" />
+  <img src="./assets/header.svg" width="100%" alt="Subham Das — Developer · Builder · Charcoal Pencil Artist" />
 </p>
 
 <h2 align="center">
@@ -47,16 +47,9 @@
 <!-- ===================== ABOUT ===================== -->
 ## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="32" alt="computer"> About Me
 
-```js
-const subham = {
-  code:        ["JavaScript", "HTML", "CSS", "SQL"],
-  frameworks:  ["React", "Node.js"],
-  tools:       ["Git", "Docker", "MongoDB", "VS Code", "Terminal"],
-  currently:   "Learning something new every day 🌱",
-  lookingFor:  "Cool people to collaborate with 👯",
-  funFact:     "Charcoal pencil artist ✏️",
-};
-```
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Animated terminal: whoami, stack, what I'm up to, and my website" width="100%" />
+</p>
 
 <!-- ===================== TECH STACK ===================== -->
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" alt="tools"> Tech Stack
@@ -90,6 +83,17 @@ const subham = {
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=subhamdas461&theme=tokyonight" alt="most commit language" width="49%" />
 </p>
 
+<!-- ===================== 3D CONTRIBUTIONS ===================== -->
+## 🧊 Contributions in 3D
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/subhamdas461/subhamdas461/output/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/subhamdas461/subhamdas461/output/profile-green-animate.svg" />
+    <img alt="3D animated contribution calendar" src="https://raw.githubusercontent.com/subhamdas461/subhamdas461/output/profile-night-rainbow.svg" width="100%" />
+  </picture>
+</p>
+
 <!-- ===================== SNAKE ===================== -->
 <p align="center">
   <picture>
@@ -97,6 +101,11 @@ const subham = {
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/subhamdas461/subhamdas461/output/github-snake.svg" />
     <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/subhamdas461/subhamdas461/output/github-snake.svg" />
   </picture>
+</p>
+
+<!-- ===================== QUOTE ===================== -->
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="random dev quote" />
 </p>
 
 <!-- ===================== FOOTER ===================== -->
