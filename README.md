@@ -70,7 +70,7 @@ const subham = {
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 <!-- ===================== STATS ===================== -->
-## <img src="https://media.giphy.com/media/fLsd3MGDSSAqd5bdDZ/giphy.gif" width="30" alt="chart"> GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=subhamdas461&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="my github stats" height="170" />
